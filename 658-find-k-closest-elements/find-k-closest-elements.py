@@ -1,11 +1,11 @@
 class Solution:
     def findClosestElements(self, arr: List[int], k: int, x: int) -> List[int]:
-        res = deque()
+        l, r = 0, len(arr) - 1
 
-        for n in arr:
-            if len(res) < k:
-                res.append(n)
-            elif abs(n - x) < abs(res[0] - x):
-                res.popleft()
-                res.append(n)
-        return list(res)
+        while r - l + 1 > k:
+            if abs(arr[r] - x) < abs(arr[l] - x):
+                l += 1
+            else:
+                r -= 1
+        
+        return arr[l: r + 1]
