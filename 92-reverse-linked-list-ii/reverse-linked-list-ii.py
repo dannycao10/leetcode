@@ -12,7 +12,7 @@ class Solution:
         
         cur = leftPrev.next
         prev = None
-        for i in range(0, right - left + 1):
+        for i in range(right - left + 1):
             temp = cur.next
             cur.next = prev
             prev = cur
