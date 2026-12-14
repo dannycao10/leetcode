@@ -6,10 +6,8 @@ class Solution:
 
         while l <= r:
             if people[l] + people[r] <= limit:
-                l += 1
                 r -= 1
-            else:
-                l += 1
+            l += 1
     
             res += 1
         
