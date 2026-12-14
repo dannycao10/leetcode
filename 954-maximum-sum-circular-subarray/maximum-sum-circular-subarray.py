@@ -13,4 +13,4 @@ class Solution:
             globalMin = min(globalMin, curMin)
             globalMax = max(globalMax, curMax) 
 
-        return max(globalMax, total - globalMin) if globalMax >= 0 else globalMax
+        return max(globalMax, total - globalMin) if globalMax > 0 else globalMax
